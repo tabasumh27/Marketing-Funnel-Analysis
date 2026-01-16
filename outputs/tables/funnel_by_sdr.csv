@@ -1,0 +1,25 @@
+stage_name,count,conversion_from_prev_pct,conversion_from_stage1_pct,segment,segment_col
+MQL Created,81,100.0,100.0,068066e24f0c643eb1d089c7dd20cd73,sdr_id
+Sales Engaged,81,100.0,100.0,068066e24f0c643eb1d089c7dd20cd73,sdr_id
+Won,81,100.0,100.0,068066e24f0c643eb1d089c7dd20cd73,sdr_id
+MQL Created,51,100.0,100.0,370c9f455f93a9a96cbe9bea48e70033,sdr_id
+Sales Engaged,51,100.0,100.0,370c9f455f93a9a96cbe9bea48e70033,sdr_id
+Won,51,100.0,100.0,370c9f455f93a9a96cbe9bea48e70033,sdr_id
+MQL Created,140,100.0,100.0,4b339f9567d060bcea4f5136b9f5949e,sdr_id
+Sales Engaged,140,100.0,100.0,4b339f9567d060bcea4f5136b9f5949e,sdr_id
+Won,140,100.0,100.0,4b339f9567d060bcea4f5136b9f5949e,sdr_id
+MQL Created,74,100.0,100.0,56bf83c4bb35763a51c2baab501b4c67,sdr_id
+Sales Engaged,74,100.0,100.0,56bf83c4bb35763a51c2baab501b4c67,sdr_id
+Won,74,100.0,100.0,56bf83c4bb35763a51c2baab501b4c67,sdr_id
+MQL Created,66,100.0,100.0,9d12ef1a7eca3ec58c545c678af7869c,sdr_id
+Sales Engaged,66,100.0,100.0,9d12ef1a7eca3ec58c545c678af7869c,sdr_id
+Won,66,100.0,100.0,9d12ef1a7eca3ec58c545c678af7869c,sdr_id
+MQL Created,55,100.0,100.0,9e4d1098a3b0f5da39b0bc48f9876645,sdr_id
+Sales Engaged,55,100.0,100.0,9e4d1098a3b0f5da39b0bc48f9876645,sdr_id
+Won,55,100.0,100.0,9e4d1098a3b0f5da39b0bc48f9876645,sdr_id
+MQL Created,59,100.0,100.0,a8387c01a09e99ce014107505b92388c,sdr_id
+Sales Engaged,59,100.0,100.0,a8387c01a09e99ce014107505b92388c,sdr_id
+Won,59,100.0,100.0,a8387c01a09e99ce014107505b92388c,sdr_id
+MQL Created,53,100.0,100.0,de63de0d10a6012430098db33c679b0b,sdr_id
+Sales Engaged,53,100.0,100.0,de63de0d10a6012430098db33c679b0b,sdr_id
+Won,53,100.0,100.0,de63de0d10a6012430098db33c679b0b,sdr_id

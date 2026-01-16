@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marketing Funnel Portfolio Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; background: #f8f9fa; }
+        h1, h2, h3 { color: #333; }
+        .warning { background: #fff3cd; border-left: 6px solid #ffecb5; padding: 12px; margin-bottom: 16px; }
+        .table { background: #fff; border-collapse: collapse; width: 100%; margin-bottom: 2em; }
+        .table th, .table td { border: 1px solid #dee2e6; padding: 8px; }
+        .table th { background: #f1f1f1; }
+        .figure { margin: 2em 0; }
+        .footnote { font-size: 0.95em; color: #555; margin-top: 1em; }
+    </style>
+</head>
+<body>
+    <h1>Marketing Funnel Portfolio Dashboard</h1>
+    <div class="warning">
+        <b>Data availability warning:</b><br>
+        The Olist closed_deals dataset contains only WON outcomes (842 rows). Losses are not present. SDR/SR assignment is only observed for won deals in this dataset.<br>
+        <b>Therefore, Engaged→Won conversion is not meaningful and should not be interpreted as 100%.</b>
+    </div>
+    <h2>Funnel Overview</h2>
+    {{ funnel_table | safe }}
+    <div class="figure">
+        {% if figures['stage_counts.png'] %}
+        <img src="data:image/png;base64,{{ figures['stage_counts.png'] }}" alt="Stage Counts" width="600" />
+        {% endif %}
+    </div>
+    <div class="footnote">Observed win rate is among all MQLs. Losses and true Engaged→Won conversion are not available in this dataset.</div>
+    <h2>Segment Diagnostics</h2>
+    {% for seg, table in segment_tables.items() %}
+        <h3>{{ seg.replace('_', ' ').title() }}</h3>
+        {{ table | safe }}
+        <div class="footnote">win_rate is observed win among MQLs; dataset includes only wins, not losses.</div>
+        {% if figures['win_rate_by_' + seg + '.png'] %}
+        <div class="figure">
+            <img src="data:image/png;base64,{{ figures['win_rate_by_' + seg + '.png'] }}" alt="Win Rate by {{ seg }}" width="600" />
+        </div>
+        {% endif %}
+    {% endfor %}
+    <h2>Model Summary</h2>
+    {{ model_metrics | safe }}
+    <div class="figure">
+        {% if figures['feature_importance.png'] %}
+        <img src="data:image/png;base64,{{ figures['feature_importance.png'] }}" alt="Feature Importance" width="600" />
+        {% endif %}
+        {% if figures['lift_chart.png'] %}
+        <img src="data:image/png;base64,{{ figures['lift_chart.png'] }}" alt="Lift Chart" width="600" />
+        {% endif %}
+        {% if figures['roc_curve.png'] %}
+        <img src="data:image/png;base64,{{ figures['roc_curve.png'] }}" alt="ROC Curve" width="600" />
+        {% endif %}
+        {% if figures['pr_curve.png'] %}
+        <img src="data:image/png;base64,{{ figures['pr_curve.png'] }}" alt="PR Curve" width="600" />
+        {% endif %}
+        {% if figures['calibration_curve.png'] %}
+        <img src="data:image/png;base64,{{ figures['calibration_curve.png'] }}" alt="Calibration Curve" width="600" />
+        {% endif %}
+    </div>
+    <h2>Lift Table</h2>
+    {{ lift_table | safe }}
+    <h2>Limitations</h2>
+    <ul>
+        <li>No lost outcomes; only MQLs and closed wins are observed.</li>
+        <li>Engaged→Won conversion is not meaningful due to data structure.</li>
+        <li>Model uses early-stage features only; scores are for ranking, not absolute probability.</li>
+        <li>All missing values shown as 'Unknown'.</li>
+    </ul>
+</body>
+</html>

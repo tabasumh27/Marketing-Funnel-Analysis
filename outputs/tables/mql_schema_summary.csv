@@ -1,0 +1,5 @@
+column,dtype,non_null_count,null_count,null_pct
+mql_id,object,8000,0,0.0
+first_contact_date,object,8000,0,0.0
+landing_page_id,object,8000,0,0.0
+origin,object,7940,60,0.75

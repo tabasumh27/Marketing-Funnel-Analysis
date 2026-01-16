@@ -1,0 +1,15 @@
+column,dtype,non_null_count,null_count,null_pct
+mql_id,object,842,0,0.0
+seller_id,object,842,0,0.0
+sdr_id,object,842,0,0.0
+sr_id,object,842,0,0.0
+won_date,object,842,0,0.0
+business_segment,object,841,1,0.12
+lead_type,object,836,6,0.71
+lead_behaviour_profile,object,665,177,21.02
+has_company,object,63,779,92.52
+has_gtin,object,64,778,92.4
+average_stock,object,66,776,92.16
+business_type,object,832,10,1.19
+declared_product_catalog_size,float64,69,773,91.81
+declared_monthly_revenue,float64,842,0,0.0

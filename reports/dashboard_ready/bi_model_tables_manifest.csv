@@ -1,0 +1,6 @@
+table_name,file_path,grain,join_keys,recommended_relationships
+bi_funnel_overview,bi_funnel_overview.csv,one row per funnel stage,,
+bi_funnel_by_segment,bi_funnel_by_segment.csv,one row per segment per segment_col,segment_col,segment_col
+bi_lead_scores,bi_lead_scores.csv,one row per MQL,mql_id,mql_id
+bi_rep_summary,bi_rep_summary.csv,one row per rep,rep,rep
+bi_cohort_summary,bi_cohort_summary.csv,one row per month,month,month

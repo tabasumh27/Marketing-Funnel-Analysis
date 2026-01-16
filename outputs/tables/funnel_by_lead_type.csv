@@ -1,0 +1,19 @@
+stage_name,count,conversion_from_prev_pct,conversion_from_stage1_pct,segment,segment_col
+MQL Created,123,100.0,100.0,industry,lead_type
+Sales Engaged,123,100.0,100.0,industry,lead_type
+Won,123,100.0,100.0,industry,lead_type
+MQL Created,104,100.0,100.0,offline,lead_type
+Sales Engaged,104,100.0,100.0,offline,lead_type
+Won,104,100.0,100.0,offline,lead_type
+MQL Created,57,100.0,100.0,online_beginner,lead_type
+Sales Engaged,57,100.0,100.0,online_beginner,lead_type
+Won,57,100.0,100.0,online_beginner,lead_type
+MQL Created,126,100.0,100.0,online_big,lead_type
+Sales Engaged,126,100.0,100.0,online_big,lead_type
+Won,126,100.0,100.0,online_big,lead_type
+MQL Created,332,100.0,100.0,online_medium,lead_type
+Sales Engaged,332,100.0,100.0,online_medium,lead_type
+Won,332,100.0,100.0,online_medium,lead_type
+MQL Created,77,100.0,100.0,online_small,lead_type
+Sales Engaged,77,100.0,100.0,online_small,lead_type
+Won,77,100.0,100.0,online_small,lead_type
